@@ -1,0 +1,14 @@
+# Secrets — never commit these
+.env
+
+# Java build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
